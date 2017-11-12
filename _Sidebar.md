@@ -1,4 +1,4 @@
-###Mulligan
+### Mulligan
 **Retry**
    [[While(Action, TimeSpan, TimeSpan?)]]
    [[While<TResult>(Func<TResult>, TimeSpan, TimeSpan?)]]
