@@ -1,4 +1,3 @@
-# Retry Class
 ### **Namespace:** Mulligan
 ### **Assemblies:** Mulligan.dll
 
