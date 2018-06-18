@@ -15,4 +15,4 @@ Contains all the various methods for allowing retrying of `Func<T>` or `Action`.
 ***
 [While<TResult>(Func<TResult>, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Func-TResult,-TimeSpan,-TimeSpan%3F))
 ***
-[While<TResult>(Predicate<TResult>, Func<TResult>, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Predicate-TResult,-Func-TResult,-TimeSpan,-TimeSpan%3F))
+[Whilegt;TResult>(Predicate<TResult>, Func<TResult>, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Predicate-TResult,-Func-TResult,-TimeSpan,-TimeSpan%3F))
