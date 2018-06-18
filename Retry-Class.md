@@ -13,6 +13,6 @@ Contains all the various methods for allowing retrying of `Func<T>` or `Action`.
 ## Methods
 [While(Action, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Func&lt;TResult&gt;,-TimeSpan,-TimeSpan%3F))
 ***
-[While<TResult>(Func<TResult>, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Func-TResult,-TimeSpan,-TimeSpan%3F))
+[While&lt;TResult&gt;(Func&lt;TResult&gt;, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Func-TResult,-TimeSpan,-TimeSpan%3F))
 ***
-[While<TResult>(Predicate<TResult>, Func<TResult>, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Predicate-TResult,-Func-TResult,-TimeSpan,-TimeSpan%3F))
+[While&lt;TResult&gt;(Predicate&lt;TResult&gt;, Func&lt;TResult&gt;, TimeSpan, TimeSpan?)](https://github.com/maxinfet/Mulligan/wiki/While-TResult-(Predicate-TResult,-Func-TResult,-TimeSpan,-TimeSpan%3F))
